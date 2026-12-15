@@ -1,8 +1,8 @@
-# Push Box Privacy Policy — Android XR
+# Push Box Privacy Policy — Android phones, tablets and Android XR
 
 - **App:** Push Box (Push Box: Sokoban Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 13, 2026
+- **Last updated:** December 15, 2026
 
 ---
 
@@ -12,7 +12,7 @@ Push Box has no accounts, no servers, no advertising and no analytics. Your prog
 
 Push Box is free to download and sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
 
-To put the puzzle on your floor, the app can use your headset's scan of the room and the position of your head. Both are optional, both are used on your device only, and the game plays without them.
+On phones and tablets the puzzle is drawn on the screen and the app asks for no permission. On an Android XR headset, to put the puzzle on your floor, the app can use your headset's scan of the room and the position of your head. Both are optional, both are used on your device only, and the game plays without them.
 
 Any user can ask us to delete their data at any time. Section 7 explains how.
 
@@ -24,7 +24,7 @@ Push Box ("the app") is a Sokoban box-pushing puzzle game published on Google Pl
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers Push Box on Android XR devices. The versions for Meta Quest and for Apple devices have their own policies.
+This policy covers Push Box from Google Play: on Android phones and tablets, and on Android XR devices. The versions for Meta Quest and for Apple devices have their own policies.
 
 ---
 
@@ -45,7 +45,11 @@ What happens:
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
-### 2.2 Mixed reality: your room, your head and your hands
+### 2.2 Phones and tablets: your touches
+
+On a phone or tablet, Android tells the app where you touch the screen: to walk the robot when you swipe, to zoom and turn the view with two fingers, and to press buttons. This is used on the spot and is never saved or sent. The app does not use your camera, your room or the position of your head there, and never asks for them.
+
+### 2.3 Android XR headsets: your room, your head and your hands
 
 - **Passthrough.** The app shows the puzzle on the floor of your room over the headset's view of the room. Android XR draws that view itself: the app never receives, saves or sends camera images.
 - **Room scan (optional).** If you allow it, the app asks Android XR for the flat surfaces it has found in your room and uses the height of the floor to stand the puzzle on it. Only that height is used, on the spot. It is never saved or sent. If you refuse, the app estimates the floor and you can drag the puzzle with the bar under the controls.
@@ -54,7 +58,7 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 Before your headset asks for the room scan and the head position, the app explains what they are for. You can change your answer at any time in the headset's settings.
 
-### 2.3 Emails you send us
+### 2.4 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -68,7 +72,7 @@ To keep your game going, the app saves the following in its private storage on y
 - Your sound settings and the board size you chose
 - Your solution credits, the levels whose solution you unlocked, and the references of the credit packs already added, so that a pack is never added twice
 - The add-ons your Google account owns: a copy of Google Play's answer, so the game also works offline
-- Whether the app has already explained the room scan and head position to you
+- Whether the app has already explained the room scan and head position to you (headsets), or you have already made your first move, so that the swipe hint is not shown again (phones and tablets)
 
 **Android backup.** If backup is turned on for your Google account, Android may include this data in the backup Google keeps for you, so that it can be restored on another device. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -78,7 +82,7 @@ To keep your game going, the app saves the following in its private storage on y
 
 We collect nothing. In particular, Push Box does **not** collect:
 
-- Your name, email address or phone number (unless you email us, as in section 2.3)
+- Your name, email address or phone number (unless you email us, as in section 2.4)
 - Your payment details
 - Hardware serial numbers or advertising identifiers
 - Location, whether precise or approximate
@@ -102,9 +106,9 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Room scan, head position, what you pinch | Not kept: used on the spot while you play. |
+| Your touches; room scan, head position and what you pinch on a headset | Not kept: used on the spot while you play. |
 | Data on your device (section 3) | Until you reset your progress (progress only), clear the app's storage or uninstall the app. |
-| Emails you send us | While we handle your request (section 2.3). |
+| Emails you send us | While we handle your request (section 2.4). |
 
 ---
 
@@ -160,8 +164,8 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 ## 10. System Permissions
 
-- **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional:** the height of your floor (section 2.2).
-- **Head position (`HEAD_TRACKING`), optional:** where you look and which side of the puzzle you stand on (section 2.2).
+- **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional, Android XR headsets only:** the height of your floor (section 2.3).
+- **Head position (`HEAD_TRACKING`), optional, Android XR headsets only:** where you look and which side of the puzzle you stand on (section 2.3).
 - **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing library, to reach Google Play for purchases.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
@@ -171,7 +175,7 @@ Push Box does not request access to the camera, microphone, location, contacts, 
 
 ## 11. Third Parties, Advertising and Sharing
 
-Push Box contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android XR, Google Play and Google Play's purchases as described in section 2.
+Push Box contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play's purchases as described in section 2.
 
 ---
 
