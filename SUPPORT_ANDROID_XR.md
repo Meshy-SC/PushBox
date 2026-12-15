@@ -1,12 +1,13 @@
-# Push Box Support (Android XR)
+# Push Box Support (Android phones, tablets and Android XR)
 
-**Welcome to Push Box Support.** We are here to help you get the most out of your puzzle experience on Android XR.
+**Welcome to Push Box Support.** We are here to help you get the most out of your puzzle experience on Android phones, tablets and Android XR headsets.
 
 ## Supported Devices
 
-Android XR headsets, from Google Play.
+- **Android phones and tablets** with Android 12L or later and a 64-bit processor, held upright or on their side.
+- **Android XR headsets.**
 
-Push Box is a mixed-reality game: the puzzle stands on the floor of your own room, over the headset's view of the room. Play standing or seated, with your hands.
+Both come from Google Play, and it is the same game: the same worlds, levels and purchases. On a phone or tablet the puzzle is drawn on the screen. On an Android XR headset Push Box is a mixed-reality game: the puzzle stands on the floor of your own room, over the headset's view of the room. Play standing or seated, with your hands.
 
 ## Frequently Asked Questions
 
@@ -16,7 +17,23 @@ Push Box is a mixed-reality game: the puzzle stands on the floor of your own roo
 Push every box onto a glowing goal tile. You can only push boxes, never pull them, and only one at a time, so plan ahead: a box pushed into a corner stays there. A box lights up when it sits on a goal.
 
 **How do I choose a level?**
-Push Box opens on the level browser, a window like any other app's. Pick a world, then a level: the app then takes over your view of the room to show the puzzle. To come back to the browser, select the level button on the toolbar (the grid, at the left of the buttons).
+Push Box opens on the level browser. Pick a world, then a level. To come back to the browser, select the level button (the grid). On a headset the browser is a window like any other app's, and a level takes over your view of the room to show the puzzle.
+
+### On a Phone or Tablet
+
+**How do I walk the robot?**
+Swipe on the board, once per step, in the direction you want to go. With a keyboard, use the arrow keys or W A S D; Z undoes, R restarts, and Escape goes back to the levels.
+
+**Can I change the view?**
+Pinch with two fingers to zoom, and twist two fingers to turn the board. Swipes always follow what you see.
+
+**What do the buttons do?**
+From left to right (or top to bottom with the phone on its side): previous level, restart the level, solution (plays the solution step by step; press it again to stop), undo the last move, and next level. The number on the solution button is your solution credits.
+
+**What is the Pushes gauge?**
+It counts your pushes against the two-star limit. It stays green while you are at or under par, turns orange up to 20% over par, and red beyond.
+
+### On an Android XR Headset
 
 **Why does the app ask about my room and my head?**
 The first time you open a level, Push Box explains two optional permissions, and your headset then asks for them:
@@ -79,28 +96,28 @@ In the level browser, open **Settings**. You can turn the background music and e
 ### Data and Privacy
 
 **What data does Push Box collect?**
-None. Your progress, settings and solution credits are stored on the device only. Purchases go through Google Play, and the app only learns, on your device, which add-ons you own. The room scan and the head position are optional and never leave the device. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_ANDROID_XR.md).
+None. Your progress, settings and solution credits are stored on the device only. Purchases go through Google Play, and the app only learns, on your device, which add-ons you own. The room scan and the head position (headsets only) are optional and never leave the device. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_ANDROID_XR.md).
 
 **How do I start over?**
 Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept.
 
 ### Troubleshooting
 
-**The puzzle does not sit on my floor.**
+**The puzzle does not sit on my floor (headset).**
 Allow the room scan (headset settings → Apps → Push Box → Permissions), then close Push Box and open it again. Without the scan the app estimates where the floor is.
 
-**The puzzle is somewhere I can't see it.**
+**The puzzle is somewhere I can't see it (headset).**
 Return to the level browser, close Push Box, and open it again: the next level asks you to place the puzzle again.
 
-**The controls stay on one side of the puzzle.**
+**The controls stay on one side of the puzzle (headset).**
 They follow you only if you allowed the head position (headset settings → Apps → Push Box → Permissions).
 
 **There is no sound.**
-Check the switches in **Settings** and the headset's volume.
+Check the switches in **Settings** and the device's volume.
 
 **The app is crashing or not responding.**
 1. Close the app and reopen it.
-2. Make sure your headset's system software is up to date.
+2. Make sure your device's system software is up to date.
 3. Update Push Box to the latest version from Google Play.
 4. If the issue persists, contact us (see below).
 
@@ -112,7 +129,7 @@ If you need further assistance or have feedback, we would love to hear from you.
 - **GitHub Issues:** [github.com/Meshy-SC/PushBox/issues](https://github.com/Meshy-SC/PushBox/issues)
 
 When contacting support, please include:
-- Your headset model
+- Your phone, tablet or headset model
 - Its system software version
 - The app version (from **Settings → About**)
 - A description of the issue
