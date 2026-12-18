@@ -4,7 +4,7 @@
 
 ## Supported Devices
 
-- **Android phones and tablets** with Android 12L or later and a 64-bit processor, held upright or on their side.
+- **Android phones and tablets** with Android 10 or later and a 64-bit processor, held upright or on their side.
 - **Android XR headsets.**
 
 Both come from Google Play, and it is the same game: the same worlds, levels and purchases. On a phone or tablet the puzzle is drawn on the screen. On an Android XR headset Push Box is a mixed-reality game: the puzzle stands on the floor of your own room, over the headset's view of the room. Play standing or seated, with your hands.
