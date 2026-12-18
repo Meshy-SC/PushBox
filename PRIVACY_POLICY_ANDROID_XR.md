@@ -2,13 +2,15 @@
 
 - **App:** Push Box (Push Box: Sokoban Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-Push Box has no accounts, no servers, no advertising and no analytics. Your progress and settings stay on your device. We cannot see them.
+Push Box has no accounts or servers of its own, no advertising and no analytics. Your progress and settings stay on your device.
+
+Push Box has leaderboards through **Google Play Games**. If you sign in to Play Games, Push Box sends your leaderboard scores (stars earned, in total and per world) to Google, and other players see them with your Play Games profile name and picture. Section 2.4 explains this.
 
 Push Box is free to download and sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
 
@@ -58,7 +60,18 @@ On a phone or tablet, Android tells the app where you touch the screen: to walk 
 
 Before your headset asks for the room scan and the head position, the app explains what they are for. You can change your answer at any time in the headset's settings.
 
-### 2.4 Emails you send us
+### 2.4 Leaderboards (Google Play Games)
+
+Push Box has an "All Worlds" leaderboard and one leaderboard per world. Your score is the total of the stars you earned: 10 points for a level solved with three stars, 7 with two, 5 with one.
+
+- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards. You can play without signing in: your scores then stay on your device.
+- **What is sent:** while you are signed in, each time you complete a level, and when the app starts, the app sends your scores to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score for each leaderboard under your Play Games player ID.
+- **What other players see:** your scores with your Play Games profile name and picture, on Push Box's leaderboards in Google's Play Games screens (opened from **Leaderboards** in the app), according to your Play Games profile's visibility settings.
+- **On your device:** the app does not save the leaderboards or other players' names.
+
+Google processes your Play Games profile, player ID and scores under [Google's Privacy Policy](https://policies.google.com/privacy) and the Play Games settings of your Google account.
+
+### 2.5 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -66,7 +79,7 @@ If you email us for support or to request deletion, we receive your email addres
 
 ## 3. Data That Stays on Your Device
 
-To keep your game going, the app saves the following in its private storage on your device. **It is not sent to us, and we cannot see it.**
+To keep your game going, the app saves the following in its private storage on your device. **It is not sent to us.** (Only your leaderboard scores, worked out from it, go to Google Play Games: section 2.4.)
 
 - Level completions, best push counts and star ratings
 - Your sound settings and the board size you chose
@@ -78,11 +91,11 @@ To keep your game going, the app saves the following in its private storage on y
 
 ---
 
-## 4. Data We Do Not Collect
+## 4. Data Push Box Does Not Use
 
-We collect nothing. In particular, Push Box does **not** collect:
+Apart from the leaderboards (section 2.4) and the emails you send us (section 2.5), Push Box does not use:
 
-- Your name, email address or phone number (unless you email us, as in section 2.4)
+- Your name, email address or phone number (unless you email us, as in section 2.5)
 - Your payment details
 - Hardware serial numbers or advertising identifiers
 - Location, whether precise or approximate
@@ -96,6 +109,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your purchases** are stored by **Google**, as part of your Google account, under [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Your leaderboard scores** are stored by **Google** with your Play Games profile, and shown to other players (section 2.4).
 - Push Box has **no servers, no database and no user accounts** of its own. We (the developer) do not receive your identity or your list of purchases. Google Play Console shows us order records for our add-ons (an order number, the item, the price and the country) and the crash details described in section 4.
 - We do not use any data processors, service providers or partners that can access this data.
 
@@ -108,7 +122,8 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
 | Your touches; room scan, head position and what you pinch on a headset | Not kept: used on the spot while you play. |
 | Data on your device (section 3) | Until you reset your progress (progress only), clear the app's storage or uninstall the app. |
-| Emails you send us | While we handle your request (section 2.4). |
+| Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Emails you send us | While we handle your request (section 2.5). |
 
 ---
 
@@ -127,9 +142,11 @@ You can delete it yourself, immediately:
 
 Your purchases are part of your Google account, and Google keeps them so that you can restore them. You can manage or delete the data Google holds about your account with Google's own tools, described in [Google's Privacy Policy](https://policies.google.com/privacy). We hold no copy of this data.
 
+Your leaderboard scores belong to your Play Games profile. You can delete your Play Games data for Push Box, or your whole Play Games profile, in your Google account's Play Games settings.
+
 ### Ask us
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we hide your entries from Push Box's leaderboards (give us your Play Games profile name so we can find them; Google lets developers hide a player's scores, and only you can delete them, as described above), delete any emails you have sent us, help you remove the data described above, and confirm it to you by email.
 
 We will not refuse a deletion request. No law requires us to keep any of this data.
 
@@ -151,6 +168,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your purchases to deliver and restore what you bought. This is necessary to perform our contract with you.
+- We send your scores to the leaderboards only while you are signed in to Play Games, because they are part of the game you chose to play. This is our legitimate interest, and you can sign out, delete your Play Games data or ask us to hide your entries at any time (section 7).
 - The room scan and the head position are used only if you allow them in your headset. This is your consent, and you can withdraw it in the headset's settings.
 - We use your emails because you asked us something. This is our legitimate interest.
 
@@ -158,7 +176,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and the Google Play Billing library, for purchases: prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered (section 2.1).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: through the Google Play Billing library for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and through the Google Play Games Services library for the leaderboards (section 2.4).
 
 ---
 
@@ -166,7 +184,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 - **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional, Android XR headsets only:** the height of your floor (section 2.3).
 - **Head position (`HEAD_TRACKING`), optional, Android XR headsets only:** where you look and which side of the puzzle you stand on (section 2.3).
-- **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing library, to reach Google Play for purchases.
+- **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing and Google Play Games Services libraries, to reach Google Play for purchases and the leaderboards.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
 Push Box does not request access to the camera, microphone, location, contacts, eye tracking, hand tracking, files outside its own storage, or any advertising identifier.
@@ -175,7 +193,7 @@ Push Box does not request access to the camera, microphone, location, contacts, 
 
 ## 11. Third Parties, Advertising and Sharing
 
-Push Box contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play's purchases as described in section 2.
+Push Box contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play, Google Play's purchases and Google Play Games as described in section 2. Other players see your Play Games profile name, picture and leaderboard scores (section 2.4).
 
 ---
 
@@ -187,7 +205,7 @@ Push Box never asks for personal details, and it handles the same limited data (
 
 ## 13. Security
 
-We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read.
+We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read. Your leaderboard scores are sent to Google through Google's own library.
 
 ---
 
