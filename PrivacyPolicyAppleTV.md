@@ -1,117 +1,127 @@
-# Privacy Policy for Push Box (Apple TV)
+# Push Box – Privacy Policy
 
-**Last updated: August 11, 2026**
+> This page has moved: https://meshy-sc.github.io/PushBox/privacy/  
+> The Apple TV version of Push Box is no longer offered. The text below covers Push Box on iPhone, iPad, Mac and Apple Vision Pro.
+
+**Last updated: December 21, 2026**
 
 ## Overview
 
-**Push Box** ("the Game", "the App") is a 3D Sokoban puzzle game developed by Meshy SC for **Apple TV (tvOS)**. 
+Push Box ("the App") is a family-friendly box-pushing puzzle game for players of all ages, available on **iPhone (iOS)**, **iPad (iPadOS)**, **Mac (macOS)** and **Apple Vision Pro (visionOS)**.
 
-We are committed to protecting the privacy of our players. Push Box is designed with a strict privacy-first principle: **we do not collect, track, store, or sell any of your personal information.**
+Push Box is designed to respect your privacy: **we do not collect, track, store, or sell any personal data.** We have no servers. What the App keeps stays on your devices and in your own iCloud account, and the services it uses (iCloud, Game Center, the App Store) are Apple's.
 
-This Privacy Policy explains how data is handled when you play Push Box on Apple TV, in full compliance with Apple’s App Store Review Guidelines (including Guideline 5.1.1) and global privacy standards.
+This Privacy Policy explains what data the App handles, how it is used, and how you can delete it.
 
 ---
 
-## 1. Information Handled by the Game
+## Information We Collect and Process
 
-Push Box processes only the minimal, non-identifiable data necessary to deliver the gameplay experience on your Apple TV:
-
-### A. Game Progress & High Scores
-Your puzzle progress is stored locally on your Apple TV using Apple's standard storage frameworks (`SwiftData` and `UserDefaults`), including:
-- Completed levels across worlds (e.g., Iron, Bronze, Silver, Gold)
-- High scores, push counts, and star ratings per level
+### 1. Game Progress & State
+The App saves your game in Apple's `SwiftData` framework on your device. This includes:
+- Levels completed across all worlds
+- Your best push count and the star rating earned per level
 - Remaining solution credits and unlocked solutions
+- Records of solution-credit purchases already added (transaction ID, product, number of credits, date), so that a pack is never added twice
+- Worlds you keep without a purchase because you played Push Box before they were sold
 
-**iCloud Synchronization (CloudKit):** If your Apple TV is signed in to an Apple Account with iCloud enabled, the Game automatically syncs your progress with your other Apple devices using Apple's **CloudKit** framework. This data is stored strictly in your own private iCloud database. We do not host external servers, and we cannot access, view, or modify your iCloud data.
+**iCloud Sync (CloudKit):** If you are signed in to iCloud, this data is synced across your iPhone, iPad, Mac and Apple Vision Pro through Apple's **CloudKit**, in your own private iCloud database linked to your Apple Account. We have no access to it.
 
-### B. Game Center Integration
-Push Box integrates with Apple’s **Game Center** on tvOS for achievements and global leaderboards:
-- When you achieve high scores or solve levels, your scores may be submitted to Apple's Game Center leaderboards.
-- Game Center operations are handled entirely by Apple’s operating system according to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We never store or transmit your Game Center ID or profile on third-party servers.
+### 2. Game Center
+If you are signed in to Game Center:
+- Each time you complete a level, the App sends your total score and that world's score to Push Box's Game Center leaderboards (one for all worlds and one per world). A level is worth 10 points with three stars, 7 with two and 5 with one. The App also reports your progress toward Push Box's achievements.
+- Other Game Center players can see your Game Center name, scores and achievements, according to your Game Center settings. You can also challenge friends from the App's Game Center screen.
+- Game Center is run by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Apple stores your scores and achievements. We do not receive or store your Game Center ID or friends list.
 
-### C. Audio & Game Preferences
-Your in-game settings (such as sound effects and background music volume/toggles) are stored locally on your Apple TV. They are never transmitted over the internet.
+### 3. Local Preferences & Audio Settings
+Your audio settings (background music and each sound effect, on or off), your appearance choice (iPhone, iPad and Mac), your board size (Apple Vision Pro) and a few markers the App needs, such as when to ask for an App Store rating, are stored on your device in `UserDefaults` (API reason `CA92.1` in our Privacy Manifest). They are not synced and never leave your device.
 
-### D. In-App Purchases (StoreKit)
-If you make optional one-time purchases (such as unlocking additional worlds or purchasing solution credit packs):
-- All transactions are processed directly by Apple via **StoreKit**.
-- Push Box receives only the anonymous transaction confirmation from Apple to unlock the content on your Apple TV.
-- **We never receive, process, or store your credit card details, billing address, or payment information.**
+### 4. In-App Purchases (StoreKit)
+If you buy add-ons (a world, or a pack of solution credits), Apple processes the payment through **StoreKit**:
+- The App receives from StoreKit the products you own and your purchase transactions, to unlock what you bought.
+- To recognise players who downloaded Push Box before worlds were sold, the App also reads from the App Store the date your Apple Account first downloaded the App.
+- **We never receive your payment details, billing address or card information.**
 
----
-
-## 2. Information We DO NOT Collect
-
-Push Box does **not** collect, store, share, or sell any personal data. Specifically:
-
-- **No Personal Identifiers:** We do not collect names, email addresses, phone numbers, or mailing addresses.
-- **No Location Tracking:** The Game does not request or access GPS or location data.
-- **No Third-Party Analytics or SDKs:** There are no third-party tracking, analytics, or profiling frameworks embedded in the Game.
-- **No Advertising:** The Game contains zero third-party advertisements or marketing trackers.
-- **No Cross-App Tracking:** We do not track you across apps or websites. The Game's Apple Privacy Manifest explicitly declares `NSPrivacyTracking = false`.
-- **No Account Creation:** You do not need to register an account or provide any credentials to play.
+### 5. Apple Vision Pro: your surroundings and head position
+On Apple Vision Pro, the App asks visionOS for world sensing (the surfaces it detects around you) to stand the puzzle on your floor. While you play, it also uses your device's position to place the puzzle where you look and to match the direction controls to the side of the puzzle you stand on. visionOS asks for your permission first. This is used on the device only, while you play, and is never stored or sent. The App never receives camera images.
 
 ---
 
-## 3. Children’s Privacy (COPPA & Family Friendly)
+## Information We Do NOT Collect
 
-Push Box is designed for players of all ages and is rated **4+** on the tvOS App Store.
+- We do **not** collect your name, physical address, email address, phone number, or contact list.
+- We do **not** collect precise or coarse location data.
+- We do **not** use third-party analytics, diagnostic tracking tools, or advertising SDKs.
+- We do **not** track you across other companies' apps or websites.
+- We do **not** access your camera, microphone, photo library, or biometric data.
+- We do **not** display advertisements.
+- We do **not** require account registration or login (other than your Apple Account for iCloud, Game Center and purchases).
 
-- We comply fully with the **Children’s Online Privacy Protection Act (COPPA)** and international child privacy regulations.
-- We do not knowingly collect personal information from children under 13 (or applicable legal age).
-- The Game contains no external web browsing, social media plugins, or unmoderated chat.
-- In-app purchases are subject to Apple’s built-in parental controls, Screen Time settings, and **Ask to Buy** on Apple TV.
-
----
-
-## 4. Data Storage & Security
-
-- **On-Device Storage:** All game assets and level logic run locally on your Apple TV. Levels are generated directly on the device, requiring no continuous internet connection to play.
-- **Secure Cloud Sync:** Any cloud-synced progress is encrypted in transit and at rest within Apple's secure iCloud infrastructure.
-- **No External Servers:** We do not operate external web servers or databases holding user records.
+The App's Privacy Manifest (`PrivacyInfo.xcprivacy`) declares no tracking (`NSPrivacyTracking = false`), no collected data types and no tracking domains.
 
 ---
 
-## 5. Player Control & Data Deletion
+## Children's Privacy
 
-You have complete control over all data generated by Push Box:
-
-- **Reset In-Game Progress:** You can reset all level completions, scores, and star ratings at any time inside the Game by navigating to **Settings → Support & Data → Reset All Progress**.
-- **Delete Local Data:** Deleting the Push Box app from your Apple TV removes all local game files and saved states.
-- **Delete iCloud Data:** You can delete your synced progress from your Apple Account at any time via your Apple TV or iOS settings (**Settings → [Your Name] → iCloud → Manage Storage → Push Box**).
+Push Box is rated 4+ on the App Store. It asks no one, child or adult, for personal information:
+- There are no advertisements or third-party tracking scripts.
+- In-app purchases are covered by Apple's parental controls and Screen Time restrictions.
+- The App has no chat. Its only links out of the App are Support, Privacy Policy, Rate and Send Feedback in Settings, and the Privacy Policy link under the purchase screens.
 
 ---
 
-## 6. Third-Party Services
+## Data Storage, Security & Retention
 
-Push Box uses only native Apple-provided system frameworks:
+- **Local Storage:** Local data stays on your device until you reset your progress or delete the App.
+- **Cloud Storage:** Synced data is kept in your private Apple iCloud database.
+- **No Servers of Our Own:** We do not operate backends, servers, or databases that store player information.
 
-| Framework / Service | Provider | Purpose |
+---
+
+## Data Deletion & Player Controls
+
+You have complete control over your data:
+- **Reset In-Game Progress:** **Settings → Support & Data → Reset All Progress** (on Mac: **Push Box → Settings → About**) permanently clears level completions, push counts and star ratings. Your purchases, solution credits and unlocked solutions are kept, and scores already sent to Game Center stay there.
+- **Delete Local Data:** Deleting Push Box from your device removes the data stored on it. Data synced to iCloud stays in your iCloud account until you delete it (below).
+- **Delete iCloud Data:** You can delete synced iCloud data via **Settings → [your name] → iCloud → Manage Storage → Push Box** on iPhone or iPad, or in System Settings on a Mac.
+
+---
+
+## Feedback & Support Communication
+
+If you email us (Settings → Send Feedback pre-fills your device type, system version and app version in a draft you can edit), we receive only what you send. We use this information solely to respond to your inquiry and resolve technical issues. We never sell, rent, or share support emails, and we delete them when you ask.
+
+---
+
+## Third-Party Services
+
+Push Box uses only Apple platform frameworks and services:
+
+| Service / Framework | Provider | Purpose |
 | :--- | :--- | :--- |
-| **iCloud (CloudKit)** | Apple Inc. | Private cross-device progress synchronization |
-| **Game Center** | Apple Inc. | Achievements and leaderboards |
-| **StoreKit** | Apple Inc. | Secure in-app purchases and purchase restoration |
+| **iCloud / CloudKit** | Apple Inc. | Syncing your progress, solution credits and unlocked solutions |
+| **Game Center** | Apple Inc. | Leaderboards, achievements and challenges |
+| **StoreKit** | Apple Inc. | In-app purchases and purchase restoration |
+| **ARKit / world sensing (visionOS)** | Apple Inc. | Placing the puzzle on your floor, on the device only |
 
-No non-Apple third-party services, ad networks, or data brokers are used.
-
----
-
-## 7. Customer Support & Feedback
-
-If you contact our support team by email, we receive only the message and details you voluntarily provide. We use your email address exclusively to respond to your support request and resolve technical issues. We will never sell, share, or use your email for marketing.
+No third-party advertising, analytics, or tracking SDKs are embedded in the App.
 
 ---
 
-## 8. Changes to This Privacy Policy
+## Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time if the Game's features or legal requirements change. Any updates will be published with a revised "Last updated" date at the top.
+We may update this Privacy Policy to reflect app updates or regulatory changes. Any modifications will be posted here with an updated "Last updated" date.
 
 ---
 
-## 9. Contact Information
+## Contact Us
 
-If you have any questions or inquiries regarding this Privacy Policy or your privacy while playing Push Box on Apple TV, please contact:
+If you have any questions, feedback, or concerns regarding this Privacy Policy or Push Box, please contact us at:
 
-- **Developer:** Meshy SC (Ahmed DALHI)
-- **Support Email:** [davinci.dalhi@gmail.com](mailto:davinci.dalhi@gmail.com)
-- **Repository:** [https://github.com/Meshy-SC/PushBox](https://github.com/Meshy-SC/PushBox)
+- **Email:** [davinci.dalhi@gmail.com](mailto:davinci.dalhi@gmail.com)
+- **Developer:** Meshy SC
+- **Support:** [https://meshy-sc.github.io/PushBox/support/](https://meshy-sc.github.io/PushBox/support/)
+
+---
+
+*This privacy policy applies to Push Box on all supported Apple platforms: iOS, iPadOS, macOS and visionOS.*

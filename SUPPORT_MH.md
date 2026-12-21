@@ -1,5 +1,7 @@
 # Push Box Support (Meta Quest)
 
+> This page has moved: https://meshy-sc.github.io/PushBox/meta-quest/support/
+
 **Welcome to Push Box Support.** We are here to help you get the most out of your puzzle experience on Meta Quest.
 
 ## Supported Devices
@@ -41,28 +43,33 @@ It counts your pushes against the two-star limit. It stays green while you are a
 **How do I unlock levels?**
 Inside a world, levels come in groups of ten: complete six levels of a group to unlock the next one.
 
-### Free Levels and Purchases
+### Levels and Purchases
 
-**What is free?**
-Push Box is free to download. The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds, are free to play.
+**What can I play without buying?**
+The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels. Buy it from the banner above the world's levels, or when the game offers it after a free level. Purchases go through the Meta Horizon Store's own checkout.
+Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the banner above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through the Meta Horizon Store's own checkout.
 
 **What are solution credits?**
-The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You get one credit free; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
+The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
 
-**I bought Push Box before it became free. Do I have to pay again?**
+**I bought the earlier version of Push Box. Do I have to pay again?**
 No. If you bought the earlier version of Push Box, the Iron, Bronze, Silver and Gold worlds stay fully yours, with every level open as before, and your completed levels carry over. Just update the App on the headset you played on.
 
 **My purchase is missing.**
-Make sure the headset is online and signed in to the account that made the purchase, then open **Settings → Restore Purchases**. If it is still missing, contact us (see below).
+Make sure the headset is online and signed in to the account that made the purchase, then open **Settings → Restore Purchases**. (Solution credits already added are not restored.) If it is still missing, contact us (see below).
 
 **How do I earn 3 stars?**
 Finish a level in par, the fewest pushes possible. Within 20% above par earns two stars, and any other finish one star. Stars are worth 10, 7 and 5 points toward your score. Replaying a level never lowers a rating you already earned.
 
 **Does the solution stop before the end?**
 Yes. It stops one move short so that you make the winning push yourself.
+
+### Leaderboards
+
+**Where are the leaderboards?**
+In the level browser, select **Leaderboards** in the side bar. Choose All Worlds or a world, and Everyone or Friends. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
 
 ### Settings
 
@@ -72,10 +79,10 @@ In the level browser, open **Settings**. You can turn the background music and e
 ### Data and Privacy
 
 **What data does Push Box collect?**
-Very little, and we never see it. Your progress, settings and solution credits are stored on the headset only. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which add-ons you own, and the App receives only that list. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_MH.md).
+Very little. Your progress, settings and solution credits are stored on the headset. Purchases go through the Meta Horizon Store: Meta uses your Meta user ID to know which add-ons you own, and the App receives that list. For the leaderboards, the App sends your scores to Meta, which shows them with your Meta display name to other Push Box players, and the App shows the names and scores of a leaderboard while you look at it. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/PushBox/meta-quest/privacy/).
 
 **How do I start over?**
-Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept.
+Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept. Scores already sent to the leaderboards are not removed.
 
 ### Troubleshooting
 

@@ -1,5 +1,7 @@
 # Push Box Support (Android phones, tablets and Android XR)
 
+> This page has moved: https://meshy-sc.github.io/PushBox/android-xr/support/
+
 **Welcome to Push Box Support.** We are here to help you get the most out of your puzzle experience on Android phones, tablets and Android XR headsets.
 
 ## Supported Devices
@@ -71,22 +73,27 @@ Finish a level in par, the fewest pushes possible. Within 20% above par earns tw
 **Does the solution stop before the end?**
 Yes. It stops one move short so that you make the winning push yourself.
 
-### Free Levels and Purchases
+### Levels and Purchases
 
-**What is free?**
-Push Box is free to download. The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds, are free to play.
+**What can I play without buying?**
+The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels. Buy it from the banner above the world's levels, or when the game offers it after a free level. Purchases go through Google Play.
+Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the banner above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through Google Play.
 
 **What are solution credits?**
-The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You get one credit free; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
+The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
 
 **My purchase is missing.**
-Make sure the device is online and signed in to the Google account that made the purchase, then open **Settings → Restore Purchases**. A payment that Google Play still shows as pending is added as soon as it completes. If a purchase is still missing, contact us (see below).
+Make sure the device is online and signed in to the Google account that made the purchase, then open **Settings → Restore Purchases**. (Solution credits already added are not restored.) A payment that Google Play still shows as pending is added as soon as it completes. If a purchase is still missing, contact us (see below).
 
 **How do I get a refund?**
 Refunds are handled by Google Play: see "Request a refund" in Google Play's help, or contact us and we will help.
+
+### Leaderboards
+
+**Where are the leaderboards?**
+In the level browser, open **Leaderboards** (the trophy on a phone or tablet). They are Google Play Games leaderboards: sign in to Play Games to send your scores. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
 
 ### Settings
 
@@ -96,10 +103,10 @@ In the level browser, open **Settings**. You can turn the background music and e
 ### Data and Privacy
 
 **What data does Push Box collect?**
-None. Your progress, settings and solution credits are stored on the device only. Purchases go through Google Play, and the app only learns, on your device, which add-ons you own. The room scan and the head position (headsets only) are optional and never leave the device. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_ANDROID_XR.md).
+Very little. Your progress, settings and solution credits stay on your device. Purchases go through Google Play, and the app only learns, on your device, which add-ons you own. If you are signed in to Google Play Games, your leaderboard scores are sent to Google and shown to other players with your Play Games profile name and picture. The room scan and the head position (headsets only) are optional and never leave the device. Push Box has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/PushBox/android-xr/privacy/).
 
 **How do I start over?**
-Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept.
+Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept. Scores already sent to the leaderboards are not removed.
 
 ### Troubleshooting
 

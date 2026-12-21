@@ -1,8 +1,10 @@
 # Push Box Privacy Policy — Android phones, tablets and Android XR
 
+> This page has moved: https://meshy-sc.github.io/PushBox/android-xr/privacy/
+
 - **App:** Push Box (Push Box: Sokoban Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -12,7 +14,7 @@ Push Box has no accounts or servers of its own, no advertising and no analytics.
 
 Push Box has leaderboards through **Google Play Games**. If you sign in to Play Games, Push Box sends your leaderboard scores (stars earned, in total and per world) to Google, and other players see them with your Play Games profile name and picture. Section 2.4 explains this.
 
-Push Box is free to download and sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
+Push Box sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
 
 On phones and tablets the puzzle is drawn on the screen and the app asks for no permission. On an Android XR headset, to put the puzzle on your floor, the app can use your headset's scan of the room and the position of your head. Both are optional, both are used on your device only, and the game plays without them.
 
@@ -22,7 +24,7 @@ Any user can ask us to delete their data at any time. Section 7 explains how.
 
 ## 1. Who We Are
 
-Push Box ("the app") is a Sokoban box-pushing puzzle game published on Google Play by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
+Push Box ("the app") is a box-pushing puzzle game published on Google Play by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
 
 Contact: **davinci.dalhi@gmail.com**
 
@@ -34,16 +36,16 @@ This policy covers Push Box from Google Play: on Android phones and tablets, and
 
 ### 2.1 Your Push Box purchases (Google Play)
 
-The first ten levels of the Iron world and the first level of every other world are free. In the app you can buy:
+The first ten levels of the Iron world and the first level of every other world can be played without a purchase. In the app you can buy:
 
-- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good
+- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
 - packs of solution credits; one credit unlocks one level's solution for good
 
 What happens:
 
 - **Payment** happens entirely in Google Play's own purchase screen, with your Google account. We never see or receive your payment details, your name, your email address or your billing address.
 - **What the app receives from Google Play, on your device:** the prices of these add-ons in your currency, the list of add-ons your Google account bought in Push Box, and a purchase reference for each one.
-- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once, and to restore your purchases after a reinstall or on another device (**Settings → Restore Purchases**). The app does not send this information anywhere.
+- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once, and to restore your world purchases after a reinstall or on another device (**Settings → Restore Purchases**). Solution credits that were already added are not restored. The app does not send this information to us or to anyone other than Google Play, to which it confirms each purchase (section 9).
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -135,7 +137,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 
 You can delete it yourself, immediately:
 
-- In Push Box, **Settings → Reset All Progress** deletes your level completions, push counts and star ratings. Your purchases and solution credits are kept.
+- In Push Box, **Settings → Reset All Progress** deletes your level completions, push counts and star ratings. Your purchases and solution credits are kept. Scores already sent to Play Games are not removed.
 - **Uninstalling Push Box**, or clearing its storage in the device's settings, permanently deletes all of the app's data from your device. World purchases stay on your Google account: if you install the app again, **Settings → Restore Purchases** brings them back.
 
 ### Data held by Google

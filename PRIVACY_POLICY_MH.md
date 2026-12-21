@@ -1,21 +1,23 @@
 # Push Box Privacy Policy — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/PushBox/meta-quest/privacy/
+
 - **App:** Push Box (Push Box Sokoban Puzzle on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
 ## Summary
 
-Push Box is free to download, sells add-ons through the Meta Horizon Store and has leaderboards. To do this, **Push Box collects and processes the following user data** through four Meta Horizon platform features:
+Push Box sells add-ons through the Meta Horizon Store and has leaderboards. To do this, **Push Box collects and processes the following user data** through four Meta Horizon platform features:
 
 - your **Meta user ID** for this app (Meta's "User ID" feature)
-- your **Meta username** (Meta's "User profile" feature), shown next to your score on the leaderboards
+- your **Meta display name** (or your Meta username if you have no display name) (Meta's "User profile" feature), shown next to your score on the leaderboards
 - your **Meta friends who also play Push Box** (Meta's "Friends" feature), to show the leaderboards among your friends
 - your **Push Box in-app purchase data**: which worlds and solution-credit packs your Meta account owns, and whether each credit pack has been delivered (Meta's "In-app purchases and/or downloadable content" feature)
 
-Push Box also sends your **leaderboard scores** (stars earned, in total and per world) to Meta's leaderboards, where other Push Box players see them with your Meta username.
+Push Box also sends your **leaderboard scores** (stars earned, in total and per world) to Meta's leaderboards, where other Push Box players see them with your Meta display name.
 
 Push Box uses this data only to show you the add-on prices, let you buy add-ons, unlock what you bought and restore it, and to run the leaderboards. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your game progress and settings are stored on your headset.
 
@@ -25,7 +27,7 @@ Any user can ask us to delete their data at any time, free of charge. Section 7 
 
 ## 1. Who We Are
 
-Push Box ("the app") is a Sokoban box-pushing puzzle game published on the Meta Horizon Store by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
+Push Box ("the app") is a box-pushing puzzle game published on the Meta Horizon Store by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
 
 Contact: **davinci.dalhi@gmail.com**
 
@@ -43,15 +45,15 @@ This policy covers Push Box on Meta Quest headsets running Meta Horizon OS (Meta
 
 ### 2.2 Your Push Box purchases (Meta "In-app purchases and/or downloadable content" feature)
 
-The first ten levels of the Iron world and the first level of every other world are free. In the app you can buy:
+The first ten levels of the Iron world and the first level of every other world can be played without a purchase. In the app you can buy:
 
-- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good
+- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
 - packs of solution credits; one credit unlocks one level's solution for good
 
 What happens:
 
 - **What is collected:** the prices of these add-ons in your currency, the list of add-ons your Meta account owns, and the identifier (SKU) of each solution-credit pack you buy and whether it has been delivered.
-- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once and then tell Meta that the pack was delivered, and to restore your purchases after a reinstall or on another headset (**Settings → Restore Purchases**).
+- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once and then tell Meta that the pack was delivered, and to restore your world purchases after a reinstall or on another headset (**Settings → Restore Purchases**). Solution credits that were already added are not restored.
 - **Payment** happens entirely in Meta's own checkout, run by Meta. Your payment details, name, email address and billing address stay with Meta.
 
 ### 2.3 The earlier version of Push Box
@@ -67,10 +69,10 @@ When the app starts, it asks Meta Horizon OS whether your Meta account is entitl
 Push Box has an "All Worlds" leaderboard and one leaderboard per world. Your score is the total of the stars you earned: 10 points for a level solved with three stars, 7 with two, 5 with one.
 
 - **What is sent:** each time you complete a level, and when the app starts, Push Box sends your scores to Meta's leaderboards through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best score for each leaderboard.
-- **What other players see:** your **Meta username** and your scores, on Push Box's leaderboards: in the app (**Leaderboards** in the side bar), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play Push Box when you pass their score, and notify you when they pass yours.
-- **Your Meta username (User profile):** when you open the leaderboards, the app receives from Meta the usernames of the players on that leaderboard, yours included, to show them next to the scores. It does not use your profile photo.
-- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for that leaderboard filtered to your Meta friends who also play Push Box. The app receives only those friends' usernames and scores, never your full friends list.
-- **What it is used for:** only to show the leaderboards. The usernames, scores and friends that the app receives are shown on the screen and are not saved by the app.
+- **What other players see:** your **Meta display name** and your scores, on Push Box's leaderboards: in the app (**Leaderboards** in the side bar), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play Push Box when you pass their score, and notify you when they pass yours.
+- **Your Meta display name (User profile):** when you open the leaderboards, the app receives from Meta the display names (or, for players without one, the usernames) of the players on that leaderboard, yours included, to show them next to the scores. It does not use your profile photo.
+- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for that leaderboard filtered to your Meta friends who also play Push Box. The app receives only those friends' display names and scores, never your full friends list.
+- **What it is used for:** only to show the leaderboards. The display names, scores and friends that the app receives are shown on the screen and are not saved by the app.
 
 ### 2.6 Mixed reality and controllers
 
@@ -109,7 +111,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your Meta user ID and your purchases** are stored by **Meta** on Meta's servers, as part of your Meta account, under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
-- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and are shown with your Meta username to other Push Box players (section 2.5).
+- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and are shown with your Meta display name to other Push Box players (section 2.5).
 - **Your game progress** (section 3) is stored on your headset, and in Meta's cloud backup if you have it turned on.
 - Push Box has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our add-ons and the crash details described in section 4.
 - No data processors, service providers or partners other than Meta have access to this data.
@@ -120,10 +122,10 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 
 | Data | How long it is kept |
 |---|---|
-| Meta user ID | Processed for each purchase request; kept by Meta as part of your Meta account. |
+| Meta user ID | Processed for each purchase or leaderboard request; kept by Meta as part of your Meta account. |
 | Your purchases | On your Meta account, kept by Meta under Meta's Privacy Policy. |
 | Your leaderboard scores | Kept by Meta on Push Box's leaderboards until we delete them at your request (section 7) or remove the leaderboard. |
-| Usernames and friends received for the leaderboards | Only while the leaderboard is on screen; not saved. |
+| Display names and friends received for the leaderboards | Only while the leaderboard is on screen; not saved. |
 | Data on your headset (section 3) | Until you reset your progress (progress only) or uninstall the app. |
 | Emails you send us | While we handle your request (section 2.7). |
 
@@ -137,12 +139,12 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 
 You can delete it yourself, immediately:
 
-- In Push Box, **Settings → Reset All Progress** deletes your level completions, push counts and star ratings. Your purchases and solution credits are kept.
+- In Push Box, **Settings → Reset All Progress** deletes your level completions, push counts and star ratings. Your purchases and solution credits are kept. Scores already sent to the leaderboards are not removed (see below).
 - **Uninstalling Push Box** permanently deletes all of the app's data from your headset. If cloud backup is on, turn it off for Push Box in your headset's settings first, or the backup can restore it when you install the app again. World purchases stay on your Meta account: if you install the app again, **Settings → Restore Purchases** brings them back.
 
 ### Your user ID, leaderboard scores and purchase data
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on Push Box's leaderboards (give us your Meta username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on Push Box's leaderboards (give us your Meta display name or username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
 
 Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
@@ -166,7 +168,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your Meta user ID and your purchases to deliver and restore what you bought, and we check on your headset whether you bought the earlier version to honour that purchase. This is necessary to perform our contract with you.
-- We run the leaderboards (your scores, your Meta username, your Meta friends who play Push Box) because they are part of the game you chose to play. This is our legitimate interest, and you can have your entries deleted at any time (section 7).
+- We run the leaderboards (your scores, your Meta display name, your Meta friends who play Push Box) because they are part of the game you chose to play. This is our legitimate interest, and you can have your entries deleted at any time (section 7).
 - The ownership check protects the app from unlicensed copies. This is our legitimate interest.
 - We use your emails because you asked us something. This is also our legitimate interest.
 
@@ -188,7 +190,7 @@ This is the only permission Push Box requests.
 
 ## 11. Third Parties, Advertising and Sharing
 
-Push Box contains **no advertising, analytics or tracking code**. Your data is never sold, rented or shared for advertising. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2. Other Push Box players see your Meta username and leaderboard scores (section 2.5).
+Push Box contains **no advertising, analytics or tracking code**. Your data is never sold, rented or shared for advertising. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2. Other Push Box players see your Meta display name and leaderboard scores (section 2.5).
 
 ---
 
