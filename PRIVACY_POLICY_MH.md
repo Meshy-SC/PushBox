@@ -4,7 +4,7 @@
 
 - **App:** Push Box (Push Box Sokoban Puzzle on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 21, 2026
+- **Last updated:** December 24, 2026
 
 ---
 
@@ -41,7 +41,7 @@ This policy covers Push Box on Meta Quest headsets running Meta Horizon OS (Meta
 
 - **What it is:** the number Meta uses to identify your Meta account inside Push Box. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
 - **How it is processed:** Push Box processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the prices of the add-ons, asks which add-ons you own, opens Meta's checkout, or marks a solution-credit pack as delivered. Meta uses it to find and record your purchases for your Meta account. On the leaderboards, Meta records your scores under your user ID, and the app compares it with the IDs on a leaderboard to highlight your own row.
-- **What it is used for:** only for in-app purchases, the ownership check (section 2.4) and the leaderboards (section 2.5). It is not used for advertising, profiling or anything else, and it is not shown in the app.
+- **What it is used for:** only for in-app purchases (section 2.2) and the leaderboards (section 2.5). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
 ### 2.2 Your Push Box purchases (Meta "In-app purchases and/or downloadable content" feature)
 
