@@ -35,7 +35,7 @@ Push Box uses Apple **iCloud (CloudKit)** to sync your completed levels, best pu
 
 ### How do I restore my purchases?
 If you bought a world on another device or reinstalled the game:
-1. Open **Settings** in the game (on Mac: **Push Box → Settings → General**).
+1. Open **Settings** in the game (on Mac also **Push Box → Settings**).
 2. In **Purchases**, select **Restore Purchases**. The same button is at the bottom of every purchase screen.
 3. The worlds bought with your Apple Account are unlocked again. Restore Purchases does not bring back solution credits. With iCloud on, your credit balance and unlocked solutions sync between your devices.
 
@@ -46,7 +46,7 @@ Solution Credits let you watch a level's solution, step by step. The first time 
 Push Box has Game Center leaderboards (one for all worlds and one per world) and achievements. A level is worth 10 points with three stars, 7 with two and 5 with one. Your scores are sent while you are signed in to Game Center.
 
 ### How do I reset my progress?
-Open **Settings → Support & Data → Reset All Progress** (on Mac: **Settings → About**). This resets level completions, push counts and star ratings; your purchased worlds, solution credits and unlocked solutions are kept.
+Open **Settings → Data → Reset All Progress**. This resets level completions, push counts and star ratings; your purchased worlds, solution credits and unlocked solutions are kept.
 
 ### A purchase didn't go through, or I want a refund.
 Purchases are handled by Apple. For refunds or billing questions, use Apple's [Report a Problem](https://reportaproblem.apple.com) page.

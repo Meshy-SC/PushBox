@@ -21,24 +21,27 @@ Push Box is a mixed-reality game: the puzzle stands on the floor of your own roo
 Push every box onto a glowing goal tile. You can only push boxes, never pull them, and only one at a time, so plan ahead: a box pushed into a corner stays there. A box turns red when it sits on a goal.
 
 **Where does the puzzle appear?**
-The first time you open a level, a pulsing marker follows your gaze across the floor. Look where you want the puzzle and select **Tap to place your level** (point and pull the trigger). Every level you play afterwards appears in the same spot, until you close the App. To move it later, point at the small bar under the toolbar, hold the trigger and drag the puzzle across the floor.
+The first time you open a level, a pulsing marker follows your gaze across the floor. Look where you want the puzzle and select **Place the Level** (point and pull the trigger). Every level you play afterwards appears in the same spot, until you close the App. To move it later, point at the small bar under the buttons, hold the trigger and drag the puzzle across the floor.
 
 **How do I move?**
 Push either thumbstick once per step. Directions always work from where you stand: walk around the puzzle and "forward" still means away from you. Point at a button and pull the trigger to press it.
 
 **How do I choose a level?**
-Push Box opens on the level browser. Pick a world, then a level. To come back to the browser, select the level button on the toolbar, or press **B** or **Y** on a controller.
+The menu's big button opens your next level. To choose another, pick a world, then a level. During a level, the level gauge opens the list of its world; the house, or **B** or **Y** on a controller, takes you back to the menu.
 
-**What do the toolbar buttons do?**
-From left to right: level selection, board size (1×, 2× and 3×), restart the level, solution (plays the solution step by step; select it again to stop), undo the last move, previous level and next level.
+**What does the bar in front of the puzzle show?**
+From left to right: the house (back to the menu), your progress in the world, the level (open the list of levels), your pushes, Settings, the previous and the next level, the task, then restart, undo, the lightbulb (plays the solution step by step; select it again to stop) and the basket (solution credits).
 
-**What is the gauge behind the puzzle?**
-It counts your pushes against the two-star limit. It stays green while you are at or under par, turns orange up to 20% over par, and red beyond.
+**Can I make the puzzle larger?**
+Yes: **Settings → Board Size** has three sizes.
+
+**What is the pushes gauge?**
+It counts your pushes against par, the fewest possible. It stays green up to par, turns orange up to 20% over par, and red beyond.
 
 ### Worlds, Stars & Scoring
 
 **How many levels are there?**
-400 puzzles in four worlds: Iron, Bronze, Silver and Gold, with 100 levels each. More worlds — Platinum, Emerald, Diamond, Master, Grandmaster and Legend — are coming in future updates.
+400 puzzles in four worlds: Meadow, Beach, Lagoon and Jungle, with 100 levels each.
 
 **How do I unlock levels?**
 Inside a world, levels come in groups of ten: complete six levels of a group to unlock the next one.
@@ -46,16 +49,16 @@ Inside a world, levels come in groups of ten: complete six levels of a group to 
 ### Levels and Purchases
 
 **What can I play without buying?**
-The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds.
+The first ten levels of the Meadow world, and the first level of the Beach, Lagoon and Jungle worlds.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the banner above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through the Meta Horizon Store's own checkout.
+Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the line above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through the Meta Horizon Store's own checkout.
 
 **What are solution credits?**
 The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
 
 **I bought the earlier version of Push Box. Do I have to pay again?**
-No. If you bought the earlier version of Push Box, the Iron, Bronze, Silver and Gold worlds stay fully yours, with every level open as before, and your completed levels carry over. Just update the App on the headset you played on.
+No. If you bought the earlier version of Push Box, the Meadow, Beach, Lagoon and Jungle worlds (they used to be called Iron, Bronze, Silver and Gold) stay fully yours, with every level open as before, and your completed levels carry over. Just update the App on the headset you played on.
 
 **My purchase is missing.**
 Make sure the headset is online and signed in to the account that made the purchase, then open **Settings → Restore Purchases**. (Solution credits already added are not restored.) If it is still missing, contact us (see below).
@@ -69,12 +72,12 @@ Yes. It stops one move short so that you make the winning push yourself.
 ### Leaderboards
 
 **Where are the leaderboards?**
-In the level browser, select **Leaderboards** in the side bar. Choose All Worlds or a world, and Everyone or Friends. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
+On the menu, select the trophy. Choose All Worlds or a world, and Everyone or Friends. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
 
 ### Settings
 
 **Where are the settings?**
-In the level browser, open **Settings**. You can turn the background music and each sound effect on or off, buy solution credits, restore purchases, open this page and the privacy policy, reset your progress, and see the App's version.
+Select the gear on the menu or during a level. You can turn the music and the sounds on or off, change the size of the puzzle, buy solution credits, restore purchases, open this page and the privacy policy, reset your progress, and see the App's version.
 
 ### Data and Privacy
 
@@ -90,7 +93,7 @@ Open **Settings → Reset All Progress**. This permanently deletes all level com
 The headset needs to track its position in the room. Make sure the room is well lit and the headset's cameras are not covered, then open the level again.
 
 **The puzzle is somewhere I can't see it.**
-Return to the level browser, close Push Box, and open it again: the next level asks you to place the puzzle again.
+Return to the menu, close Push Box, and open it again: the next level asks you to place the puzzle again.
 
 **Pointing at a button does nothing.**
 Push Box needs Touch controllers. Pick them up and press any button so the headset switches from hands to controllers, then point and pull the trigger.

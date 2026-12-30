@@ -4,7 +4,7 @@
 
 - **App:** Push Box (Push Box Sokoban Puzzle on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 24, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
@@ -45,9 +45,9 @@ This policy covers Push Box on Meta Quest headsets running Meta Horizon OS (Meta
 
 ### 2.2 Your Push Box purchases (Meta "In-app purchases and/or downloadable content" feature)
 
-The first ten levels of the Iron world and the first level of every other world can be played without a purchase. In the app you can buy:
+The first ten levels of the Meadow world and the first level of every other world can be played without a purchase. In the app you can buy:
 
-- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
+- each world (Meadow, Beach, Lagoon and Jungle), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
 - packs of solution credits; one credit unlocks one level's solution for good
 
 What happens:
@@ -58,7 +58,7 @@ What happens:
 
 ### 2.3 The earlier version of Push Box
 
-If you bought the earlier version of Push Box, the Iron, Bronze, Silver and Gold worlds stay yours, with every level open. To know this, the app checks on your headset whether the earlier version left files in the app's own storage, and when the app was first installed on the headset. If you played the earlier version, the app also reads its progress file once, to carry your completed levels over. This check runs on your headset, and its result is stored there (section 3).
+If you bought the earlier version of Push Box, the Meadow, Beach, Lagoon and Jungle worlds stay yours, with every level open. To know this, the app checks on your headset whether the earlier version left files in the app's own storage, and when the app was first installed on the headset. If you played the earlier version, the app also reads its progress file once, to carry your completed levels over. This check runs on your headset, and its result is stored there (section 3).
 
 ### 2.4 Ownership check (entitlement)
 
@@ -97,6 +97,9 @@ To keep your game going, the app stores the following in its private storage on 
 - Your solution credits, the levels whose solution you unlocked, and the identifiers of the credit packs already added, so that a pack is never added twice
 - The add-ons your Meta account owns: a copy of Meta's answer, so the game also works offline
 - Whether you bought the earlier version of Push Box (section 2.3), and a note that its progress was carried over
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 

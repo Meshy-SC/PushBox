@@ -2,7 +2,7 @@
 
 > This page has moved: https://meshy-sc.github.io/PushBox/privacy/
 
-**Last updated: December 21, 2026**
+**Last updated: December 30, 2026**
 
 ## Overview
 
@@ -60,6 +60,18 @@ The App's Privacy Manifest (`PrivacyInfo.xcprivacy`) declares no tracking (`NSPr
 
 ---
 
+## Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** the law makes the App ask. The App does nothing with the answer: the game is the same for every player.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+---
+
 ## Children's Privacy
 
 Push Box is rated 4+ on the App Store. It asks no one, child or adult, for personal information:
@@ -74,6 +86,8 @@ Push Box is rated 4+ on the App Store. It asks no one, child or adult, for perso
 - **Local Storage:** Local data stays on your device until you reset your progress or delete the App.
 - **Cloud Storage:** Synced data is kept in your private Apple iCloud database.
 - **No Servers of Our Own:** We do not operate backends, servers, or databases that store player information.
+
+**Review prompt.** After several levels won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when.
 
 ---
 

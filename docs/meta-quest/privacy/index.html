@@ -25,7 +25,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <ul>
 <li><strong>App:</strong> Push Box (Push Box Sokoban Puzzle on the Meta Horizon Store)</li>
 <li><strong>Publisher:</strong> Meshy (Ahmed Dalhi)</li>
-<li><strong>Last updated:</strong> December 24, 2026</li>
+<li><strong>Last updated:</strong> December 30, 2026</li>
 </ul>
 <hr>
 <h2>Summary</h2>
@@ -53,9 +53,9 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li><strong>What it is used for:</strong> only for in-app purchases (section 2.2) and the leaderboards (section 2.5). It is not used for advertising, profiling or anything else, and it is not shown in the app.</li>
 </ul>
 <h3>2.2 Your Push Box purchases (Meta "In-app purchases and/or downloadable content" feature)</h3>
-<p>The first ten levels of the Iron world and the first level of every other world can be played without a purchase. In the app you can buy:</p>
+<p>The first ten levels of the Meadow world and the first level of every other world can be played without a purchase. In the app you can buy:</p>
 <ul>
-<li>each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)</li>
+<li>each world (Meadow, Beach, Lagoon and Jungle), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)</li>
 <li>packs of solution credits; one credit unlocks one level's solution for good</li>
 </ul>
 <p>What happens:</p>
@@ -65,7 +65,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li><strong>Payment</strong> happens entirely in Meta's own checkout, run by Meta. Your payment details, name, email address and billing address stay with Meta.</li>
 </ul>
 <h3>2.3 The earlier version of Push Box</h3>
-<p>If you bought the earlier version of Push Box, the Iron, Bronze, Silver and Gold worlds stay yours, with every level open. To know this, the app checks on your headset whether the earlier version left files in the app's own storage, and when the app was first installed on the headset. If you played the earlier version, the app also reads its progress file once, to carry your completed levels over. This check runs on your headset, and its result is stored there (section 3).</p>
+<p>If you bought the earlier version of Push Box, the Meadow, Beach, Lagoon and Jungle worlds stay yours, with every level open. To know this, the app checks on your headset whether the earlier version left files in the app's own storage, and when the app was first installed on the headset. If you played the earlier version, the app also reads its progress file once, to carry your completed levels over. This check runs on your headset, and its result is stored there (section 3).</p>
 <h3>2.4 Ownership check (entitlement)</h3>
 <p>When the app starts, it asks Meta Horizon OS whether your Meta account is entitled to Push Box, as the Meta Horizon Store requires. It gets back a yes or no answer, which is used only for this check.</p>
 <h3>2.5 Leaderboards (Meta "User profile" and "Friends" features)</h3>
@@ -95,15 +95,17 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>Your solution credits, the levels whose solution you unlocked, and the identifiers of the credit packs already added, so that a pack is never added twice</li>
 <li>The add-ons your Meta account owns: a copy of Meta's answer, so the game also works offline</li>
 <li>Whether you bought the earlier version of Push Box (section 2.3), and a note that its progress was carried over</li>
+<li>For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first</li>
 </ul>
-<p><strong>Meta cloud backup.</strong> If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</p>
+<p><strong>Review prompt.</strong> After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.</p>
+<p><strong>Meta cloud backup.</strong> If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</p>
 <hr>
 <h2>4. Crash Reports</h2>
 <p>If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer dashboard then shows us the technical details: the headset model, the Meta Horizon OS and app versions, and where in the code the crash happened. We use them only to fix the problem.</p>
 <hr>
 <h2>5. Where Your Data Is Stored and Who Can Access It</h2>
 <ul>
-<li><strong>Your Meta user ID and your purchases</strong> are stored by <strong>Meta</strong> on Meta's servers, as part of your Meta account, under <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</li>
+<li><strong>Your Meta user ID and your purchases</strong> are stored by <strong>Meta</strong> on Meta's servers, as part of your Meta account, under <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</li>
 <li><strong>Your leaderboard scores</strong> are stored by <strong>Meta</strong> on Meta's servers, under your Meta account, and are shown with your Meta display name to other Push Box players (section 2.5).</li>
 <li><strong>Your game progress</strong> (section 3) is stored on your headset, and in Meta's cloud backup if you have it turned on.</li>
 <li>Push Box has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our add-ons and the crash details described in section 4.</li>
@@ -111,7 +113,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 </ul>
 <hr>
 <h2>6. How Long We Keep Data</h2>
-<markdown-accessiblity-table><table role="table">
+<table>
 <thead>
 <tr>
 <th>Data</th>
@@ -144,7 +146,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <td>While we handle your request (section 2.7).</td>
 </tr>
 </tbody>
-</table></markdown-accessiblity-table>
+</table>
 <hr>
 <h2>7. Requesting Data Deletion</h2>
 <p><strong>All users, in every country, can ask us to delete their data at any time. It is free, and you do not have to give a reason.</strong></p>
@@ -156,7 +158,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 </ul>
 <h3>Your user ID, leaderboard scores and purchase data</h3>
 <p>Email <strong><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></strong> with the subject <strong>"Data deletion request"</strong>, from any email address, and tell us which data you want deleted. Within <strong>30 days</strong> we delete all data we hold about you, including your entries on Push Box's leaderboards (give us your Meta display name or username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.</p>
-<p>Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in <a href="https://www.meta.com/legal/privacy-policy/" rel="nofollow">Meta's Privacy Policy</a>.</p>
+<p>Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in <a href="https://www.meta.com/legal/privacy-policy/">Meta's Privacy Policy</a>.</p>
 <p>We will not refuse a deletion request. No law requires us to keep any of this data.</p>
 <hr>
 <h2>8. Your Other Rights</h2>
@@ -168,7 +170,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>stop or restrict using it</li>
 </ul>
 <p>Email <strong><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></strong>. We answer within 30 days, free of charge.</p>
-<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr" rel="nofollow">cnil.fr</a>). Elsewhere, contact your local authority.</p>
+<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr">cnil.fr</a>). Elsewhere, contact your local authority.</p>
 <p><strong>Legal basis (for users in the EEA and the UK):</strong></p>
 <ul>
 <li>We use your Meta user ID and your purchases to deliver and restore what you bought, and we check on your headset whether you bought the earlier version to honour that purchase. This is necessary to perform our contract with you.</li>
@@ -182,7 +184,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <hr>
 <h2>10. System Permissions</h2>
 <ul>
-<li><strong>Internet (<code class="notranslate">INTERNET</code>):</strong> used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the ownership check and the leaderboards.</li>
+<li><strong>Internet (<code>INTERNET</code>):</strong> used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the ownership check and the leaderboards.</li>
 </ul>
 <p>This is the only permission Push Box requests.</p>
 <hr>
@@ -201,7 +203,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <h2>15. Contact</h2>
 <ul>
 <li><strong>Data controller:</strong> Ahmed Dalhi (Meshy), France</li>
-<li><strong>Email:</strong> <a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></li>
+<li><strong>Email:</strong> <a href="mailto:davinci.dalhi@gmail.com"><span><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></span></a></li>
 <li><strong>GitHub Issues:</strong> <a href="https://github.com/Meshy-SC/PushBox/issues">github.com/Meshy-SC/PushBox/issues</a></li>
 </ul>
 <hr>
