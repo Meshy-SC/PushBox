@@ -19,21 +19,21 @@ Both come from Google Play, and it is the same game: the same worlds, levels and
 Push every box onto a glowing goal tile. You can only push boxes, never pull them, and only one at a time, so plan ahead: a box pushed into a corner stays there. A box lights up when it sits on a goal.
 
 **How do I choose a level?**
-Push Box opens on the level browser. Pick a world, then a level. To come back to the browser, select the level button (the grid). On a headset the browser is a window like any other app's, and a level takes over your view of the room to show the puzzle.
+The menu's big button opens your next level. To choose another, pick a world, then a level. During a level, the level gauge opens the list of its world and the house takes you back to the menu. On a headset the menu is a window like any other app's, and a level takes over your view of the room to show the puzzle.
 
 ### On a Phone or Tablet
 
 **How do I walk the robot?**
-Swipe on the board, once per step, in the direction you want to go. With a keyboard, use the arrow keys or W A S D; Z undoes, R restarts, and Escape goes back to the levels.
+Swipe on the board, once per step, in the direction you want to go. With a keyboard, use the arrow keys or W A S D; Z undoes, R restarts, and Escape goes back to the menu.
 
 **Can I change the view?**
 Pinch with two fingers to zoom, and twist two fingers to turn the board. Swipes always follow what you see.
 
 **What do the buttons do?**
-From left to right (or top to bottom with the phone on its side): previous level, restart the level, solution (plays the solution step by step; press it again to stop), undo the last move, and next level. The number on the solution button is your solution credits.
+Above the board: the house (back to the menu), the gauges of the world, the level and your pushes, Settings, and the arrows to the previous and the next level. Under it: restart, undo, the lightbulb (plays the solution step by step; press it again to stop) and the basket (solution credits). The number on the lightbulb is your solution credits. With the phone on its side, all of it stands beside the board.
 
-**What is the Pushes gauge?**
-It counts your pushes against the two-star limit. It stays green while you are at or under par, turns orange up to 20% over par, and red beyond.
+**What is the pushes gauge?**
+It counts your pushes against par, the fewest possible. It stays green up to par, turns orange up to 20% over par, and red beyond.
 
 ### On an Android XR Headset
 
@@ -45,24 +45,24 @@ The first time you open a level, Push Box explains two optional permissions, and
 Both are used on your device only, and the game plays without them. You can change your answer in the headset's settings (Apps → Push Box → Permissions).
 
 **Where does the puzzle appear?**
-A marker follows your gaze across the floor. Look where you want the puzzle and pinch **Tap to place your level**. Every level you play afterwards appears in the same spot, until you close the app. If you did not allow the head position, the marker waits a little in front of where you stood when you opened the app.
+A marker follows your gaze across the floor. Look where you want the puzzle and pinch **Place the Level**. Every level you play afterwards appears in the same spot, until you close the app. If you did not allow the head position, the marker waits a little in front of where you stood when you opened the app.
 
 **How do I move the puzzle afterwards?**
-Pinch the small bar on the floor under the toolbar and drag: the puzzle follows across the floor and turns to face you.
+Pinch the small bar on the floor in front of the puzzle and drag: the puzzle follows across the floor and turns to face you.
 
 **How do I walk the robot?**
-Pinch one of the four arrows beside the puzzle, once per step. Directions always work from where you stand: walk around the puzzle and "up" still means away from you. With a keyboard, use the arrow keys or W A S D; Z undoes, R restarts, and Escape goes back to the levels.
+Pinch one of the four arrows beside the puzzle, once per step. Directions always work from where you stand: walk around the puzzle and "up" still means away from you. With a keyboard, use the arrow keys or W A S D; Z undoes, R restarts, and Escape goes back to the menu.
 
-**What do the toolbar buttons do?**
-From left to right: level selection, board size (1×, 2× and 3×), restart the level, solution (plays the solution step by step; select it again to stop), undo the last move, previous level and next level.
+**What does the bar in front of the puzzle show?**
+From left to right: the house (back to the menu), your progress in the world, the level (open the list of levels), your pushes, Settings, the previous and the next level, the task, then restart, undo, the lightbulb (plays the solution step by step; select it again to stop) and the basket (solution credits).
 
-**What is the gauge behind the puzzle?**
-It counts your pushes against the two-star limit. It stays green while you are at or under par, turns orange up to 20% over par, and red beyond.
+**Can I make the puzzle larger?**
+Yes: **Settings → Board Size** has three sizes.
 
 ### Worlds, Stars & Scoring
 
 **How many levels are there?**
-400 puzzles in four worlds: Iron, Bronze, Silver and Gold, with 100 levels each. More worlds — Platinum, Emerald, Diamond, Master, Grandmaster and Legend — are coming in future updates.
+400 puzzles in four worlds: Meadow, Beach, Lagoon and Jungle, with 100 levels each. Before version 26.1.24 the same worlds were called Iron, Bronze, Silver and Gold.
 
 **How do I unlock levels?**
 Inside a world, levels come in groups of ten: complete six levels of a group to unlock the next one.
@@ -76,10 +76,10 @@ Yes. It stops one move short so that you make the winning push yourself.
 ### Levels and Purchases
 
 **What can I play without buying?**
-The first ten levels of the Iron world, and the first level of the Bronze, Silver and Gold worlds.
+The first ten levels of the Meadow world, and the first level of the Beach, Lagoon and Jungle worlds.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the banner above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through Google Play.
+Each world is a one-time purchase that unlocks all 100 of its levels for good; inside the world they still open ten at a time as you complete levels. Buy it from the line above the world's levels, or when the game offers it after the last level you can play without it. Purchases go through Google Play.
 
 **What are solution credits?**
 The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
@@ -93,12 +93,12 @@ Refunds are handled by Google Play: see "Request a refund" in Google Play's help
 ### Leaderboards
 
 **Where are the leaderboards?**
-In the level browser, open **Leaderboards** (the trophy on a phone or tablet). They are Google Play Games leaderboards: sign in to Play Games to send your scores. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
+On the menu, select the trophy. They are Google Play Games leaderboards: sign in to Play Games to send your scores. Your score is the total of your stars: 10 points for three stars, 7 for two, 5 for one.
 
 ### Settings
 
 **Where are the settings?**
-In the level browser, open **Settings**. You can turn the background music and each sound effect on or off, buy solution credits, restore purchases, open this page and the privacy policy, reset your progress, and see the app's version.
+Select the gear on the menu or during a level. You can turn the music and the sounds on or off (on a phone also the vibrations, on a headset the size of the puzzle), buy solution credits, restore purchases, open this page and the privacy policy, reset your progress, and see the app's version.
 
 ### Data and Privacy
 
@@ -114,7 +114,7 @@ Open **Settings → Reset All Progress**. This permanently deletes all level com
 Allow the room scan (headset settings → Apps → Push Box → Permissions), then close Push Box and open it again. Without the scan the app estimates where the floor is.
 
 **The puzzle is somewhere I can't see it (headset).**
-Return to the level browser, close Push Box, and open it again: the next level asks you to place the puzzle again.
+Return to the menu, close Push Box, and open it again: the next level asks you to place the puzzle again.
 
 **The controls stay on one side of the puzzle (headset).**
 They follow you only if you allowed the head position (headset settings → Apps → Push Box → Permissions).

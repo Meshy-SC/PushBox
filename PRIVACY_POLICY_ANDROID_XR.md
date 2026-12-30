@@ -4,7 +4,7 @@
 
 - **App:** Push Box (Push Box: Sokoban Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 21, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
@@ -36,9 +36,9 @@ This policy covers Push Box from Google Play: on Android phones and tablets, and
 
 ### 2.1 Your Push Box purchases (Google Play)
 
-The first ten levels of the Iron world and the first level of every other world can be played without a purchase. In the app you can buy:
+The first ten levels of the Meadow world and the first level of every other world can be played without a purchase. In the app you can buy:
 
-- each world (Iron, Bronze, Silver and Gold), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
+- each world (Meadow, Beach, Lagoon and Jungle), which unlocks all of its levels for good (inside a world, levels still open ten at a time as you complete them)
 - packs of solution credits; one credit unlocks one level's solution for good
 
 What happens:
@@ -77,6 +77,16 @@ Google processes your Play Games profile, player ID and scores under [Google's P
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
+### 2.6 Your age range (Google Play)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts, the app asks Google Play whether such a law applies to you. Where none does, the app asks nothing more.
+
+- **What the app receives:** where a law applies, the app asks Google Play for your age range. Depending on your Google Play settings, Google may first ask you whether to share it. The app receives a range (such as 0 to 12, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off (no scores are sent and the button is not shown) and the app never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the app's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Google handles your age information under [Google's Privacy Policy](https://policies.google.com/privacy).
+
 ---
 
 ## 3. Data That Stays on Your Device
@@ -88,6 +98,9 @@ To keep your game going, the app saves the following in its private storage on y
 - Your solution credits, the levels whose solution you unlocked, and the references of the credit packs already added, so that a pack is never added twice
 - The add-ons your Google account owns: a copy of Google Play's answer, so the game also works offline
 - Whether the app has already explained the room scan and head position to you (headsets), or you have already made your first move, so that the swipe hint is not shown again (phones and tablets)
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when
+
+**Review prompt.** After several levels won in a row, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
 
 **Android backup.** If backup is turned on for your Google account, Android may include this data in the backup Google keeps for you, so that it can be restored on another device. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -125,6 +138,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Your touches; room scan, head position and what you pinch on a headset | Not kept: used on the spot while you play. |
 | Data on your device (section 3) | Until you reset your progress (progress only), clear the app's storage or uninstall the app. |
 | Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Your age range | Not kept: in the app's memory until it closes (section 2.6). |
 | Emails you send us | While we handle your request (section 2.5). |
 
 ---
@@ -178,7 +192,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: through the Google Play Billing library for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and through the Google Play Games Services library for the leaderboards (section 2.4).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: through the Google Play Billing library for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and through the Google Play Games Services library for the leaderboards (section 2.4). When it starts, it also asks Google Play whether an age law applies to you (section 2.6).
 
 ---
 
@@ -186,6 +200,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 - **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional, Android XR headsets only:** the height of your floor (section 2.3).
 - **Head position (`HEAD_TRACKING`), optional, Android XR headsets only:** where you look and which side of the puzzle you stand on (section 2.3).
+- **Vibration (`VIBRATE`), phones only:** the short taps you feel when a button is pressed or a box moves. Switch them off in Settings under Haptics.
 - **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing and Google Play Games Services libraries, to reach Google Play for purchases and the leaderboards.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
@@ -201,7 +216,7 @@ Push Box contains **no advertising, no analytics and no tracking code**. We do n
 
 ## 12. Children
 
-Push Box never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. Purchases follow the rules of the Google account in use, including Google's parental controls. A parent or guardian can request deletion of a child's data as described in section 7.
+Push Box never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age, with one exception: where Google Play tells the app that a player is under 13, the leaderboards and the review prompt are off (section 2.6). Purchases follow the rules of the Google account in use, including Google's parental controls. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 
